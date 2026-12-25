@@ -1,16 +1,27 @@
-## Hi there 👋
+# Yo, I'm BoldWolf72 🎯
 
-<!--
-**BoldWolf72/BoldWolf72** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Test automation engineer · Breaking things in a test environment
 
-Here are some ideas to get you started:
+> Hey all — Mobile developer | C++ & Python | learning Romanian & Serbian | tabletop RPGs & game dev 🚀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Toolbox:** Lua, Swift, Python & FastAPI, TypeScript, React & Node.js, Python & Flask, Kotlin, SQL & PostgreSQL
+
+### When I'm not coding
+
+- Never far from cycling
+- Will happily debate editor themes
+
+### Quick intro
+
+- ⚡ Loves traveling
+- 🌱 Learning Norwegian and Hindi
+- 💬 Ask me about automation
+- 🔭 Currently building a home lab setup
+
+### These days
+
+- 📚 Learning Zig and Python
+- 🔨 Building a weekend experiment
+- 🧪 Exploring CLI design
+
+_Cheers!_
